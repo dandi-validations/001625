@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 2244
+By severity:
+  ERROR: 783
+  WARNING: 1374
+  INFO: 87
+By validator:
+  nwbinspector: 1374
+  pynwb: 783
+  dandi: 87
+By standard:
+  N/A: 1374
+  NWB: 783
+  DANDI-LAYOUT: 87
